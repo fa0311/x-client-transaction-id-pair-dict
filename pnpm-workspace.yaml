@@ -2,3 +2,4 @@ allowBuilds:
   puppeteer: true
 minimumReleaseAgeExclude:
   - x-client-transaction-id-extract-browser
+  - x-client-transaction-id-generater
